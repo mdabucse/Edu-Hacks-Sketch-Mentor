@@ -70,9 +70,8 @@ Our interactive solver provides comprehensive, step-by-step solutions using both
 
 ## 🗓️ Hackathon Details
 
-* 💡 Hackathon: **Sankalp Hackathon**
+* 💡 Hackathon: **Edu Hack**
 * 🧑‍💻 Team: **Techiee Hackers**
-* 🏁 Duration: 36 hours
 * 🎯 Theme: Education & Skill Development
 
 ## 🧪 How to Run Locally
@@ -114,4 +113,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-> Made with ❤️ by Techiee Hackers @ Sankalp Hackathon
+> Made with ❤️ by Techiee Hackers @ Edu Hack
